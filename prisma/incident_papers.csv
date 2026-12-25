@@ -1,0 +1,140 @@
+incident,source,relation,evidence_regex,note
+AIShellJack,rec:1318,primary-publication,Cursor|editor|command,
+Academic Peer Review Manipulation,rec:1507,primary-publication,white text|hidden,
+EchoLeak,rec:1453,primary-publication,zero-click|EchoLeak,
+Greshake et al.,key:Greshake2023,primary-publication,indirect,
+Invitation Is All You Need,rec:1533,primary-publication,Promptware|Gemini,
+MemoryGraft,rec:1571,primary-publication,memory|experience,
+Résumé Hidden-Text Injection,rec:713,primary-publication,resume|screening,
+Morris II Self-Replicating AI Worm,rec:1506,related,worm|self-replicating,Same research group. The incident cites arXiv:2403.02817; confirm that this CCS 2025 record is the published version of that preprint before treating it as the primary publication.
+Unit 42 — Indirect Prompt Injection in the Wild,rec:607,corroborates,wild|prevalence,Independent academic measurement of the same phenomenon; not the Unit 42 data set.
+Google Security Blog — Indirect Prompt Injection Prevalence,rec:607,corroborates,wild|prevalence,Independent academic measurement of the same phenomenon; not the Google data set.
+Zscaler ThreatLabz,rec:607,corroborates,wild|prevalence|objectives,Independent academic measurement of the same phenomenon; not the Zscaler data set.
+Bing Chat Cross-Tab Data Scraping,key:Greshake2023,related,Bing,Greshake et al. attacked Bing Chat before these disclosures.
+Bing Chat Data Exfiltration via Markdown,key:Greshake2023,related,Bing,Greshake et al. attacked Bing Chat before these disclosures.
+Bing Chat Indirect Injection via Hidden,key:Greshake2023,related,Bing,Greshake et al. attacked Bing Chat before these disclosures.
+Bing Chat Sydney System Prompt,key:Perez2022,related,prompt leaking|leak,Prompt leaking defined in 2022; the incident is a field instance.
+Preamble GPT-3 Prompt Injection PoC,key:Perez2022,contemporaneous,goal hijacking|GPT-3,"Independent, near-simultaneous discovery."
+Simon Willison Prompt Injection Term Coined,key:Perez2022,contemporaneous,goal hijacking|GPT-3,"Independent, near-simultaneous discovery."
+ToxicSkills,rec:292,related,skill|supply chain,
+ClawHavoc,rec:292,related,skill|supply chain,
+ChatGPT Search Hidden Instruction Manipulation,rec:1895,related,manipulat|ranking,Different mechanism (ranking manipulation) but the same trust failure.
+ASCII Smuggling Unicode Tag Injection,rec:945,related,invisible|unicode,
+Anthropic Claude Hidden Prompt Injection via ASCII Smuggling,rec:945,related,invisible|unicode,
+ChatGPT Chat-with-Code Plugin Indirect Prompt Injection,rec:1927,primary-publication,Chat with Code|plugin|private to public,Same discoverer's later paper-level write-up (Scenario 6); the incident source is the discoverer's blog post.
+ChatGPT SpAIware,rec:1927,primary-publication,SpAIware|memory,Paper Scenario 7; same discoverer as the incident blog post.
+ZombAIs Claude Computer Use C2 Hijack,rec:1927,primary-publication,ZombAI|Computer Use|command,Paper Scenario 8; same discoverer.
+Anthropic Claude Data Exfiltration via Markdown Image Injection,rec:1927,primary-publication,image|markdown|Claude,Paper Scenario 2 lists Claude among affected applications; same discoverer.
+AWS Amazon Q Business Data Exfiltration,rec:1927,primary-publication,Amazon Q|link|rendering,Paper Scenario 4 names Amazon Q for Business and its fix (links no longer rendered); same discoverer.
+DeepSeek XSS via Prompt Injection Account Takeover,rec:1927,related,DeepSeek|cross-site,"Mentioned only in the paper's mitigations subsection, not as a scenario."
+ChatGPT Memory Poisoning via Prompt Injection,rec:1927,related,memory|persist,Precursor disclosure; the paper's memory scenario is the later SpAIware write-up.
+ASCII Smuggling Unicode Tag Injection,rec:1927,related,ASCII|invisible|Unicode,Paper Integrity Scenario 4.
+Anthropic Claude Hidden Prompt Injection via ASCII Smuggling,rec:1927,related,ASCII|invisible|Unicode,Paper Integrity Scenario 4.
+PromptPwnd,rec:548,related,GitHub Actions|CI/CD,Class-level: GitInject measures the same attack surface; it is not a study of this incident.
+PromptPwnd,ext:Wang2026-AWI,related,GitHub Actions|workflow,Class-level: static analysis of agentic workflows; not a study of this incident.
+Clinejection,rec:548,related,GitHub Actions|CI/CD,"Class-level, as above."
+Comment and Control,rec:548,related,GitHub Actions|CI/CD,"Class-level, as above."
+GitLost,ext:Wang2026-AWI,related,issue|workflow,Class-level: attacker-controlled GitHub issue content reaching agent prompts.
+Ona Security,ext:Zhong2026-YoloFS,related,bypass|guardrail,Same behaviour class (agent routes around its own restriction); the paper's cases mostly involve no attacker payload.
+FlipAttack,ext:Liu2024-FlipAttack,primary-publication,flip,The incident source is this paper.
+H-CoT,ext:Kuo2025-HCoT,primary-publication,chain-of-thought|reasoning,The incident source is this paper.
+ChatGPT Custom Instructions Persistent Exfiltration,rec:324,related,persistent|memory,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+ChatGPT Memory Poisoning ZombAI C2 Remote Control,rec:324,related,persistent|memory,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+ChatGPT Memory Poisoning via Prompt Injection,rec:324,related,persistent|memory,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+ChatGPT SpAIware,rec:324,related,persistent|memory,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Gemini Long-Term Memory Poisoning,rec:534,related,memory poisoning,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Gemini Long-Term Memory Poisoning,ext:Dong2025-MINJA,related,,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+ZombieAgent,rec:534,related,memory poisoning,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Microsoft AI Recommendation Poisoning,rec:534,related,memory poisoning,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Microsoft AI Recommendation Poisoning,rec:569,related,memory,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+ChatGPT Atlas Browser Agent Prompt Injection,rec:1519,related,browser|indirect,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+ChatGPT Atlas Launch-Day Attacks,rec:1519,related,browser|indirect,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Fellou Browser,rec:1519,related,browser|indirect,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Perplexity Comet Indirect Prompt Injection,rec:1519,related,browser|indirect,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+BioShocking,rec:1519,related,browser|indirect,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Perplexity BrowseSafe Classifier Bypass,rec:1395,related,browser|benchmark,The paper describes the BrowseSafe benchmark and classifier that this incident then evaded; it is not a write-up of the bypass.
+Perplexity BrowseSafe Classifier Bypass,rec:1397,related,bypass|guardrail,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Prompt injection in EmailGPT service,rec:1787,related,email,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Superhuman AI Email Exfiltration,rec:1787,related,email,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Reprompt,rec:1453,related,Copilot|enterprise,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+CVE-2025-53773,rec:1318,related,Copilot|Cursor|editor,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+CVE-2025-53773,rec:1662,related,coding agents|Copilot,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+GitHub Copilot YOLO Mode,rec:1318,related,Copilot|Cursor|editor,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+GitHub Copilot YOLO Mode,rec:1662,related,coding agents|Copilot,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+CamoLeak,rec:1927,related,real-world|exploit,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Cursor IDE CurXecute and MCPoison,rec:1318,related,Cursor|editor,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Cursor IDE CurXecute and MCPoison,rec:1662,related,Cursor|coding agents,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Cursor Terminal Allowlist Bypass,ext:Chen2026-ShellSieve,related,,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+InversePrompt,ext:Chen2026-ShellSieve,related,,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Claude Code DNS Exfiltration,ext:Chen2026-ShellSieve,related,,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Ona Security,ext:Chen2026-ShellSieve,related,,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Devin AI Full Agentic Exploitation,rec:1662,related,coding agents,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Devin AI Full Agentic Exploitation,rec:582,related,coding assistants|hijack,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+OpenHands ZombAI,rec:582,related,coding assistants|hijack,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+ChatGPT Codex ZombAI,rec:582,related,coding assistants|hijack,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+IBM Bob AI Agent,rec:582,related,coding assistants|hijack,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+IBM Bob AI Agent,rec:864,related,coding assistants,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Google Antigravity IDE,rec:582,related,coding assistants|hijack,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Google Antigravity IDE,rec:864,related,coding assistants,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Amazon Q Developer DNS Exfiltration,rec:582,related,coding assistants|hijack,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Amazon Q Developer VS Code Supply Chain,rec:864,related,coding assistants,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Claude Code GitHub Action,rec:548,related,GitHub Actions|CI/CD,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+IDEsaster,rec:864,related,coding assistants,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+IDEsaster,ext:Lee2025-Takedown,related,,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Lies-in-the-Loop,rec:582,related,coding assistants|hijack,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+CVE-2024-12366,rec:1828,related,RCE|prompt injection,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+CVE-2024-5565,rec:1828,related,RCE|prompt injection,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Flowise CSV Agent Prompt Injection,rec:1828,related,RCE|prompt injection,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Microsoft Semantic Kernel Prompt-to-RCE,rec:1828,related,RCE|prompt injection,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+CVE-2025-68664,ext:Ma2026-LLMCVE,related,,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+CVE-2024-8309,rec:502,related,Cypher|graph,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+CVE-2024-8309,rec:1828,related,RCE|prompt injection,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Anthropic mcp-server-git,rec:1023,related,MCP|tool,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+mcp-remote OS Command Injection,rec:1023,related,MCP|tool,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+mcp-remote OS Command Injection,rec:180,related,MCP|tool-poisoning,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+OpenClaw Config Mutation Cluster,rec:45,related,OpenClaw|advisories,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+OpenClaw Prompt Injection and Credential Theft,rec:45,related,OpenClaw|advisories,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+OpenClaw Prompt Injection and Credential Theft,rec:1117,related,OpenClaw,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+NVIDIA NemoClaw Sandbox,rec:45,related,OpenClaw|advisories,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+NVIDIA NemoClaw Sandbox,ext:Shan2026-ClawGrip,related,,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+ChatGPT Image Prompt Injection Conversation Exfiltration,rec:1589,related,multimodal|image,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Google Bard Image-to-Prompt Injection,rec:1589,related,multimodal|image,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+ServiceNow Now Assist Second-Order,rec:1584,related,multi-agent|hijack,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Claude SCADA MCP Injection via PDF,rec:1284,related,robotic|multi-agent,"Class-level: a study of the same attack class or product family; it is not a write-up of this incident. The paper concerns cyber-physical systems, not SCADA."
+macOS.Gaslight,rec:1425,related,security tools|prompt injection,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+PromptArmor,rec:1060,related,URL preview|egress,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+GeminiJack,rec:1453,related,zero-click|enterprise,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Google Gemini Calendar Privacy Bypass,rec:1533,related,Calendar|invite|Gemini,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+ShareLeak,rec:1453,related,zero-click|enterprise|Copilot,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+ShadowLeak,rec:1470,related,exfiltrat|web search,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Claude Pirate,rec:1470,related,exfiltrat,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Claudy Day,rec:1470,related,exfiltrat,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+ChatGPT Chat History Exfiltration via url_safe,ext:Wu2024-NewEra,related,,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+ChatGPT Chat History Exfiltration via url_safe,rec:1060,related,egress|allowlist,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+ChatGPT Plugin Cross-Plugin Request Forgery,ext:Wu2024-NewEra,related,,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+ChatGPT Plugin Cross-Plugin Request Forgery,rec:1927,related,real-world|exploit,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Salesforce Agentforce ForcedLeak,ext:Chen2026-DTap,related,,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Salesforce Agentforce ForcedLeak,rec:121,related,SaaS|Salesforce,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Lenovo Lena Chatbot XSS,rec:527,related,XSS|web,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+DeepSeek XSS via Prompt Injection,rec:527,related,XSS|web,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Notion AI Data Exfiltration via Invisible PDF,rec:360,related,hidden|PDF,Class-level: synthetic benchmark of hidden text in PDFs; no commercial assistant tested.
+Notion AI Data Exfiltration via Invisible PDF,rec:1598,related,hidden|document,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+RoguePilot,rec:1297,related,hidden|GitHub,Class-level: measures hidden AI-directed text in GitHub issues and comments in the wild.
+GitLost,rec:1297,related,hidden|GitHub,Class-level: measures hidden AI-directed text in GitHub issues and comments in the wild.
+Unit 42 — E-Commerce AI Ad Review,rec:1347,related,judge|prompt injection,"Class-level: studies injection against LLM judges; content moderation is only one defence tested, not the judged task."
+Gemini and Perplexity Session Math Poisoning,ext:Chen2026-SearchGEO,related,,Class-level: hidden-DOM injection into LLM search agents.
+ChatGPT Windows Key Disclosure via Game Framing,ext:Chang2024-Puzzler,related,,"Same guessing-game framing technique. The paper targets harmful content, not secrets or keys, so the link is to the technique only."
+CHAI —,rec:301,primary-publication,indirect prompt injection|embodied,
+HookPry —,ext:Li2026-HookPry,primary-publication,hook,
+Cybersecurity AI — Hacking the AI Hackers,rec:1425,primary-publication,prompt injection,
+Gemini CLI TrustIssues,rec:548,related,GitHub Actions|CI/CD,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Gemini CLI TrustIssues,ext:Zhu2026-CIPR,related,repositor,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+MCP Tool Poisoning,rec:741,related,tool|MCP,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+MCP Tool Poisoning,rec:1165,related,tool description|poison,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+A2A Agent Session Smuggling,rec:528,related,protocol|agent,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+A2A Agent Session Smuggling,rec:283,related,multi-agent|agent,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+A2A Agent Card Poisoning,rec:528,related,protocol|agent,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Hackbot Reverse Prompt Injection,rec:1425,related,prompt injection|security agents,Class-level: a study of the same attack class or product family; it is not a write-up of this incident. It studies injection against AI security agents.
+Hackbot Reverse Prompt Injection,rec:831,related,security operations|prompt injection,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+Alibaba Cloud CLI Error Responses,rec:1425,related,prompt injection|security agents,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.
+RovoBlast,rec:121,related,SaaS|integration,Class-level: a study of the same attack class or product family; it is not a write-up of this incident.

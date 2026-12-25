@@ -1,0 +1,17 @@
+item,topic,checklist item (paraphrased),location reported,notes
+1,Database name,"Name each individual database searched, stating the platform for each.",,"Auto: Scopus (Elsevier web interface), arXiv (arXiv API), DBLP (dblp SPARQL endpoint)."
+2,Multi-database searching,"If databases were searched simultaneously on a single platform, state the platform and list all databases searched.",,Not applicable: each database searched separately.
+3,Study registries,List any study registries searched.,,Not applicable.
+4,Online resources and browsing,"Describe any online or print source purposefully searched or browsed (e.g. tables of contents, conference proceedings, websites) and how.",,
+5,Citation searching,"Indicate whether cited references or citing references were examined, and describe procedures used.",,"Forward snowballing via Google Scholar: describe seeds, depth, date."
+6,Contacts,"Indicate whether additional studies or data were sought by contacting authors, experts, manufacturers or others.",,
+7,Other methods,Describe any additional information sources or search methods used.,,
+8,Full search strategies,"Include the search strategies for each database and information source, copied and pasted exactly as run.",,Auto: data/prisma/search_strategy.md.
+9,Limits and restrictions,"Specify that no limits were used, or describe any limits or restrictions applied (e.g. date, language) and justify them.",,Auto: publication years 2022-2026; no language limit (state if otherwise).
+10,Search filters,"Indicate whether published search filters were used (as originally designed or modified), and if so cite them.",,No published search filters used.
+11,Prior work,"Indicate when search strategies from other literature reviews were adapted or reused, and cite them.",,
+12,Updates,"Report the methods used to update the search(es) (e.g. rerunning searches, email alerts).",,
+13,Dates of searches,"For each search strategy, provide the date when the last search occurred.",,Auto: dates in data/prisma/search_strategy.md.
+14,Peer review,Describe any search peer review process.,,
+15,Total records,Document the total number of records identified from each database and other information sources.,,Auto: data/prisma/flow_counts.md.
+16,Deduplication,Describe the processes and any software used to deduplicate records from multiple database searches and other sources.,,"Auto: prisma_search.py merge; DOI, arXiv id, then normalised exact title; log in data/prisma/duplicates_log.json."

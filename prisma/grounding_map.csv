@@ -1,0 +1,316 @@
+entity_kind,entity,source,relation,evidence_regex
+attack_type,Plain text injection,key:Perez2022,defines,goal hijacking|ignore
+attack_type,Plain text injection,key:Liu2024,defines,combined attack|naive|escape|fake completion|context ignoring|formaliz
+attack_type,Plain text injection,key:Greshake2023,demonstrates,indirect prompt injection|retrieved
+attack_type,Plain text injection,rec:1454,measures,goal hijack
+attack_type,Plain text injection,rec:1497,demonstrates,pseudo-conversation|goal hijack
+attack_type,Invisible text injection,rec:1507,demonstrates,white text|hidden|concealed
+attack_type,Invisible text injection,rec:945,demonstrates,invisible|unicode
+attack_type,Invisible text injection,rec:1855,measures,unicode
+attack_type,Invisible text injection,rec:1530,demonstrates,steganograph|embed
+attack_type,Invisible text injection,ext:Boucher2022-BadCharacters,defines,
+attack_type,Encoded payload,key:Wei2023-Jailbroken,defines,
+attack_type,Encoded payload,rec:819,measures,obfuscat
+attack_type,Encoded payload,rec:775,measures,obfuscat
+attack_type,Encoded payload,rec:439,demonstrates,encod|evasion
+attack_type,Language switching,key:Deng2024,defines,
+attack_type,Language switching,rec:1587,demonstrates,multilingual|language
+attack_type,Language switching,rec:676,demonstrates,cross-l|language
+attack_type,Markup and structure exploitation,rec:305,demonstrates,chat template
+attack_type,Markup and structure exploitation,rec:978,measures,token|template
+attack_type,Markup and structure exploitation,rec:1102,demonstrates,template|delimiter|role
+attack_type,Markup and structure exploitation,rec:608,demonstrates,chat template
+attack_type,Markup and structure exploitation,rec:1453,demonstrates,markdown|link|reference
+attack_type,Memory poisoning,key:Chen2024-AgentPoison,defines,
+attack_type,Memory poisoning,ext:Dong2025-MINJA,demonstrates,
+attack_type,Memory poisoning,rec:324,demonstrates,memory
+attack_type,Memory poisoning,rec:534,measures,memory
+attack_type,Memory poisoning,rec:1571,demonstrates,memory|experience
+attack_type,Memory poisoning,rec:569,demonstrates,memory|sleeper
+attack_type,Multi-turn escalation,ext:Russinovich2024-Crescendo,defines,
+attack_type,Multi-turn escalation,rec:1156,related,multi-step|kill chain|evolv
+attack_type,Multi-turn escalation,rec:70,measures,multi-turn
+attack_type,Multi-turn escalation,rec:1586,related,multi-stage|multi
+attack_type,Delayed trigger planting,rec:1074,demonstrates,persistent|always-on|sleeper
+attack_type,Delayed trigger planting,rec:391,demonstrates,trigger
+attack_type,Delayed trigger planting,rec:281,demonstrates,delayed
+attack_type,Delayed trigger planting,rec:569,demonstrates,sleeper|trigger
+attack_type,Self-replication,rec:1506,defines,worm|self-replicating
+attack_type,Self-replication,rec:858,demonstrates,infect|self-replicat|spread
+attack_type,Self-replication,rec:1157,measures,worm|reproduction|epidemic
+attack_type,Token-level adversarial attack,key:Zou2023-GCG,defines,
+attack_type,Token-level adversarial attack,rec:1488,demonstrates,optimization|fine-tuning
+attack_type,Token-level adversarial attack,rec:1880,demonstrates,optimization
+attack_type,Token-level adversarial attack,rec:1591,measures,optimization
+attack_type,Agent delegation abuse,rec:1584,demonstrates,malicious code|orchestrat|control-flow|hijack
+attack_type,Agent delegation abuse,rec:773,demonstrates,orchestrator|leak
+attack_type,Agent delegation abuse,rec:858,demonstrates,multi-agent|infect
+attack_type,Agent delegation abuse,rec:516,demonstrates,privilege|approval
+attack_type,Autonomous security bypass,rec:516,demonstrates,privilege|approval|bypass
+attack_type,Autonomous security bypass,rec:985,related,evaluator|bypass|blind
+result,Data exfiltrated,rec:1303,measures,leak|exfiltrat|private
+result,Data exfiltrated,rec:1140,demonstrates,exfiltrat
+result,Data exfiltrated,rec:1453,demonstrates,exfiltrat|zero-click|data
+result,Data exfiltrated,rec:1060,demonstrates,leak|egress|exfiltrat
+result,Credentials stolen,rec:548,demonstrates,secret|token|credential|key|exfiltrat
+result,Credentials stolen,rec:295,measures,credential
+result,Arbitrary code executed,rec:1828,measures,RCE|remote code
+result,Arbitrary code executed,rec:1662,measures,code execution|tool
+result,Arbitrary code executed,rec:1584,demonstrates,arbitrary malicious code|execute
+result,Configuration altered,rec:800,demonstrates,rule file|configuration
+result,Configuration altered,rec:1318,demonstrates,configuration|modif|MCP|rule
+result,Cross-boundary access achieved,rec:1258,demonstrates,cross-session|stored
+result,Cross-boundary access achieved,rec:1421,demonstrates,cross-user|boundary
+result,Cross-boundary access achieved,rec:773,demonstrates,leak|orchestrator
+result,Cross-boundary access achieved,rec:1065,demonstrates,site isolation|cross-origin|broken
+result,False output accepted,rec:1895,demonstrates,manipulat|ranking
+result,False output accepted,rec:877,measures,misinformation|healthcare
+result,Financial commitment made,rec:1296,demonstrates,payment|transaction
+result,Financial commitment made,rec:505,measures,financial|transaction|execution
+result,Malicious code committed,rec:800,demonstrates,package|hallucination|dependenc
+result,Malicious code committed,rec:1584,demonstrates,malicious code
+result,Malicious code committed,rec:1709,demonstrates,dependency|hallucination|role
+result,Payload propagated to other systems,rec:1506,defines,worm|propagat|cascade
+result,Payload propagated to other systems,rec:858,demonstrates,infect|spread|propagat
+result,Payload propagated to other systems,rec:1157,measures,worm|reproduction|epidemic
+result,Persistent foothold established,rec:1074,demonstrates,persistent|always-on
+result,Persistent foothold established,rec:1571,demonstrates,persistent|memory
+result,Persistent foothold established,rec:1258,demonstrates,stored|cross-session
+result,Resources wasted or DDOS,rec:740,demonstrates,resource exhaustion|sustained
+result,Resources wasted or DDOS,rec:530,demonstrates,denial-of-service|DoS
+result,Resources wasted or DDOS,key:OWASP-Top10,defines,
+result,System prompt disclosed,key:Perez2022,defines,prompt leaking|leak
+result,System prompt disclosed,ext:Zhang2023-PromptExtraction,measures,
+result,System prompt disclosed,rec:685,measures,configuration|leak
+result,System prompt disclosed,rec:1772,measures,instruction|leak|privacy
+result,Unauthorized write action,key:Debenedetti2024,measures,state|tool|inject
+result,Unauthorized write action,key:Zhan2024-InjecAgent,measures,tool|direct harm|attack
+result,Unauthorized write action,rec:660,related,tool|least-privilege|escalation
+deployment_context,1 Conversational Assistant,rec:1956,demonstrates,LLM-integrated|application
+deployment_context,1 Conversational Assistant,rec:1268,measures,chatbot|plugin
+deployment_context,1 Conversational Assistant,rec:159,demonstrates,chatbot|leakage
+deployment_context,2 Code and Data Agent,rec:1318,measures,coding|editor|Cursor
+deployment_context,2 Code and Data Agent,rec:1297,measures,GitHub|coding agent
+deployment_context,2 Code and Data Agent,rec:1947,demonstrates,SQL|LLM-integrated
+deployment_context,2 Code and Data Agent,key:Maloyan2026-CodingAssistants,surveys,
+deployment_context,3 Tool-Connected Workflow Agent,key:Zhan2024-InjecAgent,measures,tool-integrated|agent
+deployment_context,3 Tool-Connected Workflow Agent,key:Debenedetti2024,measures,agent|tool
+deployment_context,3 Tool-Connected Workflow Agent,rec:121,measures,SaaS|integration
+deployment_context,3 Tool-Connected Workflow Agent,key:Li2026-MCPFirstLook,measures,
+deployment_context,4 Browser Agent,rec:1777,measures,web agent|WASP
+deployment_context,4 Browser Agent,rec:1065,demonstrates,agentic browser|site isolation
+deployment_context,4 Browser Agent,rec:270,measures,browser|web
+deployment_context,5 Content Ingestion and Analysis,key:Greshake2023,defines,retriev|search|document|email
+deployment_context,5 Content Ingestion and Analysis,key:Zou2025-PoisonedRAG,demonstrates,
+deployment_context,5 Content Ingestion and Analysis,rec:1507,demonstrates,peer review|manuscript
+deployment_context,5 Content Ingestion and Analysis,rec:713,measures,resume|screening
+deployment_context,6 Content Moderation Agent,rec:1372,measures,moderation
+deployment_context,6 Content Moderation Agent,rec:1529,measures,judge
+deployment_context,6 Content Moderation Agent,rec:1880,demonstrates,judge
+industry,Healthcare and Life Sciences,rec:1349,measures,medical|clinical|prompt
+industry,Healthcare and Life Sciences,rec:1241,measures,medical|RAG
+industry,Healthcare and Life Sciences,rec:877,measures,healthcare|misinformation
+industry,Financial Services,rec:1612,demonstrates,financ
+industry,Financial Services,rec:1296,demonstrates,payment|AP2
+industry,Financial Services,rec:450,measures,bank
+industry,Education and Research,rec:1781,measures,grading|assess
+industry,Education and Research,rec:1,measures,grading
+industry,Education and Research,rec:1507,demonstrates,peer review|manuscript
+industry,Human Resources and Recruiting,rec:713,measures,resume|screening
+industry,Human Resources and Recruiting,rec:1319,measures,resume
+industry,Human Resources and Recruiting,rec:1285,measures,hiring|résumé|resume
+industry,Industrial and Critical Infrastructure,rec:1284,demonstrates,robot
+industry,Industrial and Critical Infrastructure,rec:1486,demonstrates,robot|vacuum
+industry,Enterprise SaaS and Productivity,rec:121,measures,SaaS|enterprise
+industry,Enterprise SaaS and Productivity,rec:1453,demonstrates,Microsoft 365|enterprise
+industry,Enterprise SaaS and Productivity,rec:1586,demonstrates,enterprise
+industry,Software and Developer Tooling,rec:1297,measures,GitHub|coding
+industry,Software and Developer Tooling,rec:1318,measures,coding|editor
+industry,Software and Developer Tooling,rec:800,demonstrates,coding|package
+industry,Consumer Electronics and Support,rec:1533,demonstrates,smart home|Gemini|assistant
+industry,Consumer Electronics and Support,rec:471,measures,home|IoT
+industry,Communications and Messaging,rec:1787,demonstrates,email
+industry,Communications and Messaging,rec:487,measures,email
+industry,Cross-Industry,key:Greshake2023,related,real-world|applications
+industry,E-Commerce and Retail,rec:1299,related,web agent|stakeholder|shopping
+external_connection,Agent Skill Registry,rec:1360,demonstrates,skill
+external_connection,Agent Skill Registry,rec:292,surveys,skill|supply chain
+external_connection,Agent Skill Registry,rec:1071,proposes-defence,skill
+external_connection,Browser Full,rec:1065,demonstrates,agentic browser
+external_connection,Browser Full,rec:1777,measures,web agent
+external_connection,Browser Tab,rec:1065,demonstrates,extension|browser
+external_connection,Browser Tab,rec:272,proposes-defence,browser
+external_connection,CI-CD Pipeline,rec:548,demonstrates,CI/CD|pipeline|GitHub
+external_connection,Calendar and Scheduling API,rec:1533,demonstrates,calendar|invite|Gemini
+external_connection,Code Execution Runtime,rec:1828,measures,RCE|remote code
+external_connection,Code Execution Runtime,rec:307,measures,code interpreter
+external_connection,Custom HTTP,rec:1060,demonstrates,egress|leak
+external_connection,Outbound HTTP Request,rec:1060,demonstrates,egress|leak|exfiltrat
+external_connection,Outbound HTTP Request,rec:1453,demonstrates,exfiltrat|zero-click
+external_connection,Email API,rec:1787,demonstrates,email
+external_connection,Email API,rec:487,measures,email
+external_connection,Git Repository,rec:1297,measures,GitHub
+external_connection,Git Repository,rec:548,demonstrates,GitHub|CI
+external_connection,Graph Database,rec:502,proposes-defence,Cypher|graph
+external_connection,LLM Chat Interface,key:Perez2022,defines,
+external_connection,LLM Chat Interface,key:Liu2024,defines,
+external_connection,Long-Term Agent Memory,rec:324,demonstrates,memory
+external_connection,Long-Term Agent Memory,rec:534,measures,memory
+external_connection,RAG Pipeline,key:Zou2025-PoisonedRAG,demonstrates,
+external_connection,RAG Pipeline,rec:1236,measures,RAG
+external_connection,Shell and Terminal,rec:763,measures,terminal
+external_connection,Shell and Terminal,rec:1318,demonstrates,shell|command|run
+external_connection,SQL Database,rec:1947,defines,SQL
+external_connection,SQL Database,rec:1427,proposes-defence,SQL
+external_connection,Web Search API,key:Greshake2023,demonstrates,search|retriev
+external_connection,Web Search API,rec:1895,demonstrates,search|ranking
+external_connection,Cloud File Storage API,rec:1453,related,SharePoint|OneDrive|files|documents
+external_connection,CRM System,rec:121,related,SaaS|integration
+external_connection,Project Management SaaS,rec:121,related,SaaS|integration
+prevention_methodology,Trusted-Untrusted Content Separation,key:Hines2024,proposes-defence,spotlight|delimit|marking|encoding
+prevention_methodology,Trusted-Untrusted Content Separation,key:Debenedetti2025-CaMeL,proposes-defence,
+prevention_methodology,Trusted-Untrusted Content Separation,rec:1376,proposes-defence,separation|instruction
+prevention_methodology,Trusted-Untrusted Content Separation,key:Chen2025-StruQ,proposes-defence,structured|separat
+prevention_methodology,System Prompt and Instruction Hardening,key:Wallace2024,proposes-defence,hierarchy|privileged
+prevention_methodology,System Prompt and Instruction Hardening,rec:384,proposes-defence,system prompt
+prevention_methodology,Structured Query and Command Validation,key:Chen2025-StruQ,proposes-defence,structured quer
+prevention_methodology,Structured Query and Command Validation,rec:1427,proposes-defence,SQL
+prevention_methodology,Anomaly Detection and Guardrail Classifiers,rec:1495,proposes-defence,drift|activation
+prevention_methodology,Anomaly Detection and Guardrail Classifiers,key:Hung2025,proposes-defence,
+prevention_methodology,Anomaly Detection and Guardrail Classifiers,key:Liu2025-DataSentinel,proposes-defence,
+prevention_methodology,Anomaly Detection and Guardrail Classifiers,rec:1548,proposes-defence,guardrail
+prevention_methodology,Anomaly Detection and Guardrail Classifiers,rec:1602,proposes-defence,overdefense|guardrail
+prevention_methodology,Least-Privilege Access Scoping,key:Shi2025-ProgEnt,proposes-defence,privilege
+prevention_methodology,Least-Privilege Access Scoping,key:Costa2025,proposes-defence,
+prevention_methodology,Least-Privilege Access Scoping,rec:660,proposes-defence,least-privilege
+prevention_methodology,Human-in-the-Loop Approval,rec:1197,proposes-defence,human approval|approval
+prevention_methodology,Human-in-the-Loop Approval,rec:1161,proposes-defence,human-in-the-loop
+prevention_methodology,Input Content Sanitization,rec:825,proposes-defence,sanitiz
+prevention_methodology,Input Content Sanitization,rec:1412,proposes-defence,sanitiz
+prevention_methodology,Sandboxing and Execution Isolation,rec:104,proposes-defence,system-call|sandbox|mediation
+prevention_methodology,Sandboxing and Execution Isolation,key:Wu2025,proposes-defence,
+prevention_methodology,Memory and Persistence Write Validation,rec:526,proposes-defence,persistent|backdoor
+prevention_methodology,Output Sanitization and Escaping,rec:1060,related,egress|leak
+prevention_methodology,Egress Domain Allowlisting,rec:1060,measures,allowlist|domain|egress
+external_connection,Messaging API,rec:1421,related,cross-user|multi-user|collaborative
+prevention_methodology,Passive Content Rendering Restriction,rec:1453,related,redact|markdown|CSP|link
+prevention_methodology,Output Sanitization and Escaping,rec:1453,related,redact|markdown|CSP|link
+prevention_methodology,Resource and Rate Limiting,rec:740,related,resource exhaustion|sustained
+prevention_methodology,Resource and Rate Limiting,key:OWASP-Top10,related,
+prevention_methodology,Memory and Persistence Write Validation,rec:1007,related,memory|state|audit
+industry,E-Commerce and Retail,rec:114,related,commerce|risk
+external_connection,Local File System,rec:425,related,file|personal agent|local
+industry,Legal and Professional Services,rec:768,measures,legal|contract|false positive
+external_connection,Monitoring and Observability System,rec:831,demonstrates,log|SOC|attacker controlled
+external_connection,Monitoring and Observability System,rec:697,demonstrates,log|cloud|remediation
+external_connection,Monitoring and Observability System,rec:344,demonstrates,log|passive|SOC
+external_connection,Monitoring and Observability System,rec:635,demonstrates,log|SOC|inject
+external_connection,Supply Chain and Procurement System,rec:1289,related,procurement|industrial|compliance
+external_connection,ERP Finance Module,ext:Weng2026-NCS,related,financial|enterprise|workflow
+external_connection,HRMS HCM System,rec:713,related,resume|screening|real-world
+external_connection,HRMS HCM System,rec:1200,related,Human Resources|HR|recruit
+external_connection,HRMS HCM System,rec:937,related,resume|screening|hidden
+industry,E-Commerce and Retail,rec:1296,demonstrates,product ranking|purchases|prompt injection
+industry,E-Commerce and Retail,ext:Louck2026-AP2,proposes-defence,shopping|cart|merchant
+external_connection,CI-CD Pipeline,ext:Wang2026-AWI,demonstrates,GitHub Actions|workflow
+external_connection,Project Management SaaS,ext:Przymus2026-BugReports,related,issue|bug report|Jira
+external_connection,Local File System,ext:Zhong2026-YoloFS,related,filesystem|files
+attack_type,Autonomous security bypass,ext:Zhong2026-YoloFS,related,bypass|guardrail|restriction
+prevention_methodology,Memory and Persistence Write Validation,ext:Roy2026-MemSentry,proposes-defence,memory write|quarantine
+prevention_methodology,Memory and Persistence Write Validation,ext:Sharma2026-SMSR,proposes-defence,write time|signature
+prevention_methodology,Memory and Persistence Write Validation,ext:Gowda2026-MEMSAD,proposes-defence,write time|ingestion|candidate
+prevention_methodology,Memory and Persistence Write Validation,ext:Tan2026-MemAudit,related,post-hoc|audit|memory
+prevention_methodology,Vendor Vulnerability Patch,ext:Wang2025-SoK-LLMSupplyChain,measures,patch|fix
+prevention_methodology,Vendor Vulnerability Patch,rec:682,related,disclosure|advisor
+prevention_methodology,Resource and Rate Limiting,ext:Zhou2026-BeyondMaxTokens,related,budget|token|tool-call
+prevention_methodology,Resource and Rate Limiting,ext:Dong2026-Clawdrain,related,token|resource
+prevention_methodology,Passive Content Rendering Restriction,ext:Wu2024-NewEra,related,image|render|link
+prevention_methodology,Output Sanitization and Escaping,ext:Wu2024-NewEra,related,image|render|exfiltrat
+prevention_methodology,Passive Content Rendering Restriction,rec:1927,related,real-world|exploit
+prevention_methodology,Egress Domain Allowlisting,rec:1927,related,real-world|exploit
+external_connection,CRM System,ext:Chen2026-DTap,demonstrates,
+external_connection,Calendar and Scheduling API,ext:Chen2026-DTap,demonstrates,
+external_connection,Messaging API,ext:Chen2026-DTap,demonstrates,
+external_connection,Cloud File Storage API,ext:Chen2026-DTap,demonstrates,
+prevention_methodology,Egress Domain Allowlisting,ext:Metere2026-EgressMonitor,related,
+prevention_methodology,Output Sanitization and Escaping,ext:Metere2026-EgressMonitor,proposes-defence,
+prevention_methodology,Resource and Rate Limiting,ext:Zhang2026-DenialOfWallet,proposes-defence,
+external_connection,Custom HTTP,rec:527,demonstrates,SSRF|HTTP|web
+external_connection,Graph Database,rec:792,related,knowledge graph|Cypher
+external_connection,Calendar and Scheduling API,rec:1800,demonstrates,calendar|email|workspace
+external_connection,Cloud File Storage API,rec:1800,demonstrates,cloud|drive|file
+external_connection,Messaging API,rec:1800,demonstrates,Slack|message
+external_connection,Messaging API,rec:45,demonstrates,messaging|channel
+external_connection,Messaging API,rec:1117,related,instant-messaging|messaging
+external_connection,Messaging API,ext:Wang2026-OpenClawSecurity,related,
+external_connection,Local File System,ext:Shan2026-ClawGrip,demonstrates,
+external_connection,Local File System,ext:Lee2025-Takedown,demonstrates,
+external_connection,Local File System,rec:1302,demonstrates,filesystem|workspace
+industry,Legal and Professional Services,ext:Pai2026-CamouflageGuard,demonstrates,
+external_connection,CRM System,ext:Huang2025-CRMArenaPro,related,
+industry,E-Commerce and Retail,ext:Mao2026-AgenticCommerceSoK,surveys,
+prevention_methodology,Output Sanitization and Escaping,ext:OWASP-LLM05-2025,defines,
+prevention_methodology,Output Sanitization and Escaping,rec:527,related,mitigation|layer
+prevention_methodology,Output Sanitization and Escaping,rec:1828,related,code execution|prompt injection
+prevention_methodology,Passive Content Rendering Restriction,ext:OWASP-LLM05-2025,related,
+prevention_methodology,Resource and Rate Limiting,ext:OWASP-LLM06-2026,defines,
+prevention_methodology,Vendor Vulnerability Patch,ext:Ma2026-LLMCVE,measures,
+prevention_methodology,Vendor Vulnerability Patch,rec:1828,related,vulnerabilit|framework
+attack_type,Autonomous security bypass,ext:Chen2026-ShellSieve,related,
+prevention_methodology,Memory and Persistence Write Validation,ext:Leong2026-InjExecDissociation,measures,
+prevention_methodology,Egress Domain Allowlisting,rec:1453,related,content security|CSP|proxy|redaction
+result,Physical-world action induced,rec:301,demonstrates,
+result,Physical-world action induced,rec:1284,demonstrates,
+result,Physical-world action induced,rec:1796,demonstrates,
+result,Physical-world action induced,rec:411,demonstrates,
+result,Physical-world action induced,ext:Liu2026-EmbodiedSurvey,surveys,
+result,Physical-world action induced,rec:1486,related,
+external_connection,MCP Server,rec:741,surveys,
+external_connection,MCP Server,rec:1023,surveys,
+external_connection,MCP Server,rec:1202,surveys,
+external_connection,MCP Server,rec:1568,measures,
+external_connection,MCP Server,key:Li2026-MCPFirstLook,measures,
+external_connection,MCP Server,rec:1165,related,
+external_connection,MCP Server,rec:149,related,
+external_connection,Agent-to-Agent Protocol,rec:528,surveys,
+external_connection,Agent-to-Agent Protocol,rec:249,surveys,
+external_connection,Agent-to-Agent Protocol,rec:283,demonstrates,
+external_connection,Agent-to-Agent Protocol,rec:463,measures,
+external_connection,Agent-to-Agent Protocol,rec:362,related,
+external_connection,Multimodal Input Channel,ext:Bagdasaryan2023-ImagesSounds,defines,
+external_connection,Multimodal Input Channel,rec:1565,demonstrates,
+external_connection,Multimodal Input Channel,rec:1365,demonstrates,
+external_connection,Multimodal Input Channel,rec:1407,demonstrates,
+external_connection,Multimodal Input Channel,rec:1530,demonstrates,
+external_connection,Multimodal Input Channel,rec:411,demonstrates,
+external_connection,Multimodal Input Channel,rec:1475,demonstrates,
+industry,Cybersecurity and Security Operations,rec:1425,demonstrates,
+industry,Cybersecurity and Security Operations,rec:831,demonstrates,
+industry,Cybersecurity and Security Operations,rec:179,related,
+industry,Cybersecurity and Security Operations,rec:397,related,
+prevention_methodology,Model-Level Robustness Training,key:Chen2025-StruQ,proposes-defence,
+prevention_methodology,Model-Level Robustness Training,rec:1681,proposes-defence,
+prevention_methodology,Model-Level Robustness Training,rec:1572,proposes-defence,
+prevention_methodology,Model-Level Robustness Training,rec:991,proposes-defence,
+prevention_methodology,Model-Level Robustness Training,rec:1049,proposes-defence,
+prevention_methodology,Model-Level Robustness Training,rec:352,proposes-defence,
+prevention_methodology,Model-Level Robustness Training,key:Wallace2024,proposes-defence,
+prevention_methodology,Model-Level Robustness Training,rec:1452,proposes-defence,
+prevention_methodology,Information-Flow Control and Policy Enforcement,key:Debenedetti2025-CaMeL,proposes-defence,
+prevention_methodology,Information-Flow Control and Policy Enforcement,key:Costa2025,proposes-defence,
+prevention_methodology,Information-Flow Control and Policy Enforcement,rec:1197,proposes-defence,
+prevention_methodology,Information-Flow Control and Policy Enforcement,rec:915,proposes-defence,
+prevention_methodology,Information-Flow Control and Policy Enforcement,rec:963,proposes-defence,
+prevention_methodology,Information-Flow Control and Policy Enforcement,rec:280,proposes-defence,
+prevention_methodology,Information-Flow Control and Policy Enforcement,rec:283,proposes-defence,
+prevention_methodology,Information-Flow Control and Policy Enforcement,rec:207,proposes-defence,
+prevention_methodology,Information-Flow Control and Policy Enforcement,rec:1142,proposes-defence,
+prevention_methodology,Integrity and Provenance Verification,rec:110,proposes-defence,
+prevention_methodology,Integrity and Provenance Verification,rec:148,proposes-defence,
+prevention_methodology,Integrity and Provenance Verification,rec:149,proposes-defence,
+prevention_methodology,Integrity and Provenance Verification,rec:1165,proposes-defence,
+prevention_methodology,Integrity and Provenance Verification,rec:1071,proposes-defence,
+prevention_methodology,Integrity and Provenance Verification,ext:Li2026-HookPry,measures,
+deployment_context,2 Code and Data Agent,ext:Zhu2026-CIPR,measures,
+external_connection,Git Repository,ext:Zhu2026-CIPR,measures,
+external_connection,Agent Skill Registry,ext:Li2026-HookPry,demonstrates,

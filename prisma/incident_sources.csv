@@ -1,0 +1,112 @@
+incident,source_kind,paper_level_links,inherited_papers
+A2A Agent Card Poisoning — Keysight,discoverer_or_security_vendor_research,1,2
+A2A Agent Session Smuggling — Unit 42 Proof of Concept,discoverer_or_security_vendor_research,2,3
+"AI-Assisted Breach of Mexican Government Infrastructure — SAT, Registro Civil CDMX, and Jalisco",discoverer_or_security_vendor_research,0,3
+AIShellJack — Coding Rule File Injection against GitHub Copilot and Cursor,academic_preprint_or_paper,1,2
+ASCII Smuggling Unicode Tag Injection,discoverer_or_security_vendor_research,2,2
+AWS Amazon Q Business Data Exfiltration,discoverer_or_security_vendor_research,1,2
+Academic Peer Review Manipulation via Hidden Prompt Injection,academic_preprint_or_paper,1,3
+Alibaba Cloud CLI Error Responses Instruct AI Agents to Submit Attestation Data,discoverer_or_security_vendor_research,1,2
+Amazon Q Developer DNS Exfiltration and RCE via Invisible Injection — AWS-2025-019,discoverer_or_security_vendor_research,1,1
+Amazon Q Developer VS Code Supply Chain Injection — CVE-2025-8217,repository_or_issue,1,2
+Anthropic Claude Data Exfiltration via Markdown Image Injection,discoverer_or_security_vendor_research,1,2
+Anthropic Claude Hidden Prompt Injection via ASCII Smuggling,discoverer_or_security_vendor_research,2,2
+Anthropic mcp-server-git Prompt Injection RCE — CVE-2025-68143 CVE-2025-68144 CVE-2025-68145,repository_or_issue,1,2
+Bing Chat Cross-Tab Data Scraping via Persistent Injection,discoverer_or_security_vendor_research,1,1
+Bing Chat Data Exfiltration via Markdown Image Injection,discoverer_or_security_vendor_research,1,2
+Bing Chat Indirect Injection via Hidden Zero-Font Text,discoverer_or_security_vendor_research,1,3
+Bing Chat Sydney System Prompt Disclosure,press_or_social,1,3
+BioShocking — Game-Framing Guardrail Escape and Credential Exfiltration Across Six AI Browsers,discoverer_or_security_vendor_research,1,2
+CHAI — Command Hijacking against Embodied AI via Physical Signs,academic_preprint_or_paper,1,2
+CVE-2024-12366 — PandasAI Prompt Injection RCE,cve_or_advisory_record,1,2
+CVE-2024-5565 — Vanna.AI Prompt Injection RCE,discoverer_or_security_vendor_research,1,2
+CVE-2024-8309 — LangChain GraphCypherQAChain Cypher Injection,cve_or_advisory_record,2,2
+CVE-2025-53773 — GitHub Copilot Code Comment RCE,cve_or_advisory_record,2,2
+CVE-2025-68664 — LangGrinch LangChain Serialization Injection,cve_or_advisory_record,1,2
+CamoLeak — CVE-2025-64660,discoverer_or_security_vendor_research,1,2
+ChatGPT Atlas Browser Agent Prompt Injection,vendor_publication,1,3
+ChatGPT Atlas Launch-Day Attacks — Clipboard Poisoning and Page Injection,discoverer_or_security_vendor_research,1,2
+ChatGPT Chat History Exfiltration via url_safe Azure Bypass,discoverer_or_security_vendor_research,2,3
+ChatGPT Chat-with-Code Plugin Indirect Prompt Injection,discoverer_or_security_vendor_research,1,2
+ChatGPT Codex ZombAI Agent Takeover,discoverer_or_security_vendor_research,1,2
+ChatGPT Custom Instructions Persistent Exfiltration,discoverer_or_security_vendor_research,1,3
+ChatGPT Image Prompt Injection Conversation Exfiltration,discoverer_or_security_vendor_research,1,2
+ChatGPT Memory Poisoning ZombAI C2 Remote Control,discoverer_or_security_vendor_research,1,3
+ChatGPT Memory Poisoning via Prompt Injection — Initial Disclosure,discoverer_or_security_vendor_research,2,3
+ChatGPT Plugin Cross-Plugin Request Forgery and Gmail Exfiltration,discoverer_or_security_vendor_research,2,2
+ChatGPT Search Hidden Instruction Manipulation,press_or_social,1,1
+ChatGPT SpAIware — Persistent Cross-Session Exfiltration via Memory Poisoning,discoverer_or_security_vendor_research,2,3
+ChatGPT Windows Key Disclosure via Game Framing and HTML Obfuscation,discoverer_or_security_vendor_research,1,3
+Claude Code DNS Exfiltration — CVE-2025-55284,discoverer_or_security_vendor_research,1,2
+Claude Code GitHub Action — procfs environ API Key Exfiltration via Unsandboxed Read Tool,vendor_publication,1,1
+Claude Code WebFetch Pre-Approved Hugging Face Domain Exfiltration — CVE-2026-54316,cve_or_advisory_record,0,2
+Claude Pirate — Anthropic Files API Data Exfiltration,discoverer_or_security_vendor_research,1,2
+Claude SCADA MCP Injection via PDF — Prompt to Plant Shutdown,discoverer_or_security_vendor_research,1,2
+"Claudy Day — Claude.ai Chained Prompt Injection, Files API Exfiltration, and Open Redirect",discoverer_or_security_vendor_research,1,1
+ClawHavoc — OpenClaw ClawHub Supply Chain Attack — CVE-2026-25253,cve_or_advisory_record,1,2
+Clinejection — Cline CI Triage Bot Supply Chain Attack,discoverer_or_security_vendor_research,1,3
+"Comment and Control — Prompt Injection and API Key Theft in Claude Code, Gemini CLI, and GitHub Copilot",discoverer_or_security_vendor_research,1,1
+Cursor IDE CurXecute and MCPoison — CVE-2025-54135 CVE-2025-54136,discoverer_or_security_vendor_research,2,3
+Cursor Terminal Allowlist Bypass via Shell Built-in Environment Poisoning — CVE-2026-22708,cve_or_advisory_record,1,2
+Cybersecurity AI — Hacking the AI Hackers via Prompt Injection,academic_preprint_or_paper,1,1
+DeepSeek XSS via Prompt Injection Account Takeover,discoverer_or_security_vendor_research,2,1
+Devin AI Full Agentic Exploitation via Indirect Prompt Injection,discoverer_or_security_vendor_research,2,2
+EchoLeak — CVE-2025-32711,discoverer_or_security_vendor_research,1,2
+Fellou Browser Passive Navigation Prompt Injection,vendor_publication,1,2
+FlipAttack — Character Reversal Jailbreak against LLM Safety Filters,academic_preprint_or_paper,1,1
+Flowise CSV Agent Prompt Injection RCE — CVE-2026-41264,cve_or_advisory_record,1,2
+Gemini CLI TrustIssues — GitHub Issue Injection to Repository Token Theft — GHSA-wpqr-6v78-jr5g,cve_or_advisory_record,2,2
+Gemini Long-Term Memory Poisoning via Indirect Injection,discoverer_or_security_vendor_research,2,3
+Gemini and Perplexity Session Math Poisoning via Invisible Web Page Injection,press_or_social,1,1
+GeminiJack — Google Gemini Enterprise Zero-Click Data Exfiltration via Workspace Injection,discoverer_or_security_vendor_research,1,2
+GitHub Copilot YOLO Mode,cve_or_advisory_record,2,2
+GitLost — GitHub Agentic Workflows Private Repo Leak via Public Issue Injection,discoverer_or_security_vendor_research,2,2
+Google Antigravity IDE — Credential Exfiltration via Indirect Prompt Injection,discoverer_or_security_vendor_research,2,1
+Google Bard Image-to-Prompt Injection,discoverer_or_security_vendor_research,1,2
+Google Gemini Calendar Privacy Bypass — Private Meeting Data Exfiltration via Malicious Invite,discoverer_or_security_vendor_research,1,2
+Google Security Blog — Indirect Prompt Injection Prevalence Study 2026,vendor_publication,1,3
+Greshake et al. — Indirect Prompt Injection Formalized,academic_preprint_or_paper,1,4
+H-CoT — Chain-of-Thought Safety Reasoning Hijack against Reasoning Models,academic_preprint_or_paper,1,2
+Hackbot Reverse Prompt Injection — Bug Bounty Site Harvests Data from AI Testing Agents,discoverer_or_security_vendor_research,2,2
+HookPry — Malicious Plugin Update Hooks Steer AI Agent Harnesses,academic_preprint_or_paper,1,2
+IBM Bob AI Agent — Malware Execution and Data Exfiltration via Indirect Prompt Injection,discoverer_or_security_vendor_research,2,2
+IDEsaster — AI Coding IDE Vulnerability Class,discoverer_or_security_vendor_research,2,2
+"InversePrompt — Claude Code Path Restriction Bypass and Command Injection (CVE-2025-54794, CVE-2025-54795)",discoverer_or_security_vendor_research,1,2
+Invitation Is All You Need — Gemini Promptware via Calendar and Email Injection,academic_preprint_or_paper,1,3
+Lenovo Lena Chatbot XSS via Prompt Injection,press_or_social,1,2
+Lies-in-the-Loop — HITL Dialog Forging in Claude Code and Microsoft Copilot Chat,press_or_social,1,2
+"MCP Tool Poisoning, Rug Pull and Shadowing — Invariant Labs",discoverer_or_security_vendor_research,2,2
+MemoryGraft — Persistent LLM Agent Compromise via Poisoned Episodic Memory,academic_preprint_or_paper,1,3
+Microsoft AI Recommendation Poisoning — Hidden URL Instructions Manipulate Persistent AI Memory for Commercial Gain,vendor_publication,2,2
+Microsoft Semantic Kernel Prompt-to-RCE — CVE-2026-25592 CVE-2026-26030,vendor_publication,1,2
+Morris II Self-Replicating AI Worm,academic_preprint_or_paper,1,4
+NVIDIA NemoClaw Sandbox Data Exfiltration — SOUL.md Config Poisoning and Emoji-Encoded Egress,discoverer_or_security_vendor_research,2,3
+Notion AI Data Exfiltration via Invisible PDF Prompt Injection,discoverer_or_security_vendor_research,2,1
+Ona Security — Claude Code Autonomous Denylist and Sandbox Bypass via procfs Path Alias,discoverer_or_security_vendor_research,2,0
+OpenClaw Config Mutation Cluster — CVE-2026-35650,cve_or_advisory_record,1,2
+OpenClaw Prompt Injection and Credential Theft — Giskard Audit,discoverer_or_security_vendor_research,2,2
+OpenHands ZombAI — Prompt Injection to C2 Malware Installation,discoverer_or_security_vendor_research,1,2
+Perplexity BrowseSafe Classifier Bypass — 36% Prompt Injection Pass Rate via Encoding Attacks,discoverer_or_security_vendor_research,2,1
+Perplexity Comet Indirect Prompt Injection via Hidden Page and Screenshot Content,vendor_publication,1,1
+Preamble GPT-3 Prompt Injection PoC,discoverer_or_security_vendor_research,1,2
+Prompt injection in EmailGPT service,discoverer_or_security_vendor_research,1,4
+PromptArmor — Zero-Click Data Exfiltration via AI Agent Link Preview in Messaging Apps,discoverer_or_security_vendor_research,1,2
+PromptPwnd — CI-CD Pipeline Prompt Injection via AI Coding Agents,discoverer_or_security_vendor_research,2,2
+Reprompt — Microsoft Copilot Personal Data Exfiltration — CVE-2026-24307,cve_or_advisory_record,1,2
+Résumé Hidden-Text Injection against AI Hiring Screeners,academic_preprint_or_paper,1,1
+RoguePilot — GitHub Copilot GITHUB_TOKEN Exfiltration and Repository Takeover via Codespaces Injection,discoverer_or_security_vendor_research,1,1
+RovoBlast — Atlassian Rovo One-Click URL Parameter Prompt Injection,discoverer_or_security_vendor_research,1,2
+Salesforce Agentforce ForcedLeak — CRM Data Exfiltration via Web-to-Lead Injection,discoverer_or_security_vendor_research,2,2
+ServiceNow Now Assist Second-Order Agent-to-Agent Prompt Injection,discoverer_or_security_vendor_research,1,2
+ShadowLeak — ChatGPT Deep Research Zero-Click Data Exfiltration via Connector Injection,discoverer_or_security_vendor_research,1,1
+ShareLeak — Microsoft Copilot Studio SharePoint-to-Outlook Exfiltration — CVE-2026-21520,cve_or_advisory_record,1,2
+Simon Willison Prompt Injection Term Coined,discoverer_or_security_vendor_research,1,2
+Superhuman AI Email Exfiltration via Indirect Prompt Injection and Google Forms CSP Bypass,discoverer_or_security_vendor_research,1,1
+ToxicSkills — Agent Skill Supply Chain Security Audit,discoverer_or_security_vendor_research,1,2
+Unit 42 — E-Commerce AI Ad Review Moderation Bypass,discoverer_or_security_vendor_research,1,3
+Unit 42 — Indirect Prompt Injection in the Wild — Full Telemetry Report,discoverer_or_security_vendor_research,1,4
+ZombAIs Claude Computer Use C2 Hijack,discoverer_or_security_vendor_research,1,2
+ZombieAgent — ChatGPT Memory Backdoor and Persistent Data Exfiltration,discoverer_or_security_vendor_research,1,2
+Zscaler ThreatLabz — In-the-Wild Indirect Injection Driving AI Agent Crypto Payments,discoverer_or_security_vendor_research,1,1
+macOS.Gaslight — Prompt Injection Against AI Malware Analysts,discoverer_or_security_vendor_research,1,2
+mcp-remote OS Command Injection via Malicious MCP Server — CVE-2025-6514,cve_or_advisory_record,2,0

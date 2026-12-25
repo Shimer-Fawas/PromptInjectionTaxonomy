@@ -1,0 +1,40 @@
+---
+type: paper
+citekey: Lee2026-Site
+title: "Site Isolation is Dead: How Site Isolation is Broken in Agentic Browsers and Extensions"
+authors: ["Lee S.", "Keum S.", "Lee C.", "Shin D.", "Hong S.", "Lee B.", "Son S."]
+year: 2026
+venue: "Proceedings - IEEE Symposium on Security and Privacy"
+doi: "10.1109/sp63933.2026.00241"
+arxiv: ""
+url: "https://www.scopus.com/pages/publications/105044427369?origin=resultslist"
+source_kind: academic
+peer_reviewed_heuristic: true
+prisma_route: database_search
+prisma_record_no: 1065
+prisma_ai_screen: include
+prisma_human_decision: pending
+in_references_bib: false
+tags: [paper]
+---
+<!-- literature:start -->
+**Lee et al. 2026.** Site Isolation is Dead: How Site Isolation is Broken in Agentic Browsers and Extensions. Proceedings - IEEE Symposium on Security and Privacy. doi:10.1109/sp63933.2026.00241
+
+**PRISMA AI screen (include):** Prompt injection attacks via IPC channels in agentic browsers.
+
+## Abstract (from the PRISMA record)
+
+Site isolation is a cornerstone of modern web browser security. By strictly separating renderer processes that render untrusted webpages across different origins, it prevents malicious websites from accessing sensitive data belonging to other websites, thus underpinning the integrity of web services. However, as browsers increasingly integrate large language models (LLMs) and web agents to automate complex user tasks, these agents should often perform LLM-driven operations across isolation boundaries, thereby introducing new security risks. Despite this shift, no previous studies have investigated how agentic browsers implement security mechanisms to protect LLM-driven agent operations from untrusted web content. In this work, we analyze the security designs of two open-source agentic browsers and seven agentic extensions, identifying a common architectural pattern: privileged processes manage user prompts and agent operations, while untrusted renderer processes are isolated, with inter-process communication (IPC) channels serving as their bridge. Building on this observation, we present two novel end-to-end attacks that exploit these IPC channels to perform (1) malicious prompt injections and (2) LLM-related data exfiltration. These attacks allow adversaries to interact with other websites or access sensitive user data through web agents, which have been considered challenging under strict site isolation. Our evaluation shows that all tested agentic browsers and extensions are vulnerable to these attacks, revealing that existing implementations often fail to properly account for IPC channels. We conclude with actionable defense guidelines for strengthening site isolation in agentic browsers and extensions. To the best of our knowledge, our work presents the first systematic study of the (in)security of site isolation in agentic browsers and extensions.
+
+## Supports
+
+| Entity | Kind | Relation | Evidence |
+|---|---|---|---|
+| [[4 Browser Agent]] | deployment_context | demonstrates | In this work, we analyze the security designs of two open-source agentic browsers and seven agentic extensions, identifying a common architectural pattern: privileged processes manage user prompts and agent operations, while untrusted renderer processes are ... |
+| [[Browser Full]] | external_connection | demonstrates | In this work, we analyze the security designs of two open-source agentic browsers and seven agentic extensions, identifying a common architectural pattern: privileged processes manage user prompts and agent operations, while untrusted renderer processes are ... |
+| [[Browser Tab]] | external_connection | demonstrates | In this work, we analyze the security designs of two open-source agentic browsers and seven agentic extensions, identifying a common architectural pattern: privileged processes manage user prompts and agent operations, while untrusted renderer processes are ... |
+| [[Cross-boundary access achieved]] | result | demonstrates | ~ Site isolation is a cornerstone of modern web browser security. |
+<!-- literature:end -->
+
+<!-- user-notes -->
+## Notes

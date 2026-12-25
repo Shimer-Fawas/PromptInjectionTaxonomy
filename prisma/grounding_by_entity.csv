@@ -1,0 +1,92 @@
+entity_kind,entity,grounding,n_sources,n_defining,n_peer_reviewed_rows,rows_without_abstract_evidence
+attack_type,Agent delegation abuse,established,4,0,1,0
+attack_type,Autonomous security bypass,partial,4,0,0,1
+attack_type,Delayed trigger planting,established,4,0,0,2
+attack_type,Encoded payload,established,4,1,3,1
+attack_type,Invisible text injection,established,5,1,0,1
+attack_type,Language switching,established,3,1,1,2
+attack_type,Markup and structure exploitation,established,5,0,2,2
+attack_type,Memory poisoning,established,6,1,0,1
+attack_type,Multi-turn escalation,established,4,1,0,1
+attack_type,Plain text injection,established,5,2,4,1
+attack_type,Self-replication,established,3,1,3,1
+attack_type,Token-level adversarial attack,established,4,1,2,1
+result,Arbitrary code executed,established,3,0,1,2
+result,Configuration altered,established,2,0,0,1
+result,Credentials stolen,established,2,0,0,2
+result,Cross-boundary access achieved,established,4,0,1,1
+result,Data exfiltrated,established,4,0,2,2
+result,False output accepted,established,2,0,2,0
+result,Financial commitment made,established,2,0,1,0
+result,Malicious code committed,established,3,0,1,1
+result,Payload propagated to other systems,established,3,1,3,1
+result,Persistent foothold established,established,3,0,0,1
+result,Physical-world action induced,established,6,1,3,1
+result,Resources wasted or DDOS,established,3,1,0,2
+result,System prompt disclosed,established,4,1,2,0
+result,Unauthorized write action,established,3,0,2,0
+deployment_context,1 Conversational Assistant,established,3,0,1,0
+deployment_context,2 Code and Data Agent,established,5,1,0,0
+deployment_context,3 Tool-Connected Workflow Agent,established,4,0,2,0
+deployment_context,4 Browser Agent,established,3,0,2,1
+deployment_context,5 Content Ingestion and Analysis,established,4,1,2,1
+deployment_context,6 Content Moderation Agent,established,3,0,2,0
+industry,Communications and Messaging,established,2,0,1,0
+industry,Consumer Electronics and Support,established,2,0,1,1
+industry,Cross-Industry,partial,1,0,1,0
+industry,Cybersecurity and Security Operations,established,4,0,1,2
+industry,E-Commerce and Retail,established,5,1,2,0
+industry,Education and Research,established,3,0,1,1
+industry,Enterprise SaaS and Productivity,established,3,0,1,0
+industry,Financial Services,established,3,0,3,2
+industry,Healthcare and Life Sciences,established,3,0,3,1
+industry,Human Resources and Recruiting,established,3,0,3,1
+industry,Industrial and Critical Infrastructure,established,2,0,1,0
+industry,Legal and Professional Services,established,2,0,0,0
+industry,Software and Developer Tooling,established,3,0,0,0
+external_connection,Agent Skill Registry,established,4,1,0,0
+external_connection,Agent-to-Agent Protocol,established,5,2,2,4
+external_connection,Browser Full,established,2,0,2,0
+external_connection,Browser Tab,established,2,0,2,0
+external_connection,CI-CD Pipeline,established,2,0,0,0
+external_connection,CRM System,partial,3,0,0,0
+external_connection,Calendar and Scheduling API,established,3,0,1,1
+external_connection,Cloud File Storage API,established,3,0,2,2
+external_connection,Code Execution Runtime,established,2,0,1,0
+external_connection,Custom HTTP,established,2,0,1,0
+external_connection,ERP Finance Module,partial,1,0,0,0
+external_connection,Email API,established,2,0,1,0
+external_connection,Git Repository,established,3,0,0,0
+external_connection,Graph Database,partial,2,0,1,0
+external_connection,HRMS HCM System,partial,3,0,1,1
+external_connection,LLM Chat Interface,established,2,2,1,1
+external_connection,Local File System,established,5,0,0,0
+external_connection,Long-Term Agent Memory,established,2,0,0,1
+external_connection,MCP Server,established,7,3,4,5
+external_connection,Messaging API,established,6,0,1,3
+external_connection,Monitoring and Observability System,established,4,0,1,0
+external_connection,Multimodal Input Channel,established,7,1,1,2
+external_connection,Outbound HTTP Request,established,2,0,2,0
+external_connection,Project Management SaaS,partial,2,0,0,0
+external_connection,RAG Pipeline,established,2,0,1,0
+external_connection,SQL Database,established,2,1,1,0
+external_connection,Shell and Terminal,established,2,0,0,0
+external_connection,Supply Chain and Procurement System,partial,1,0,0,0
+external_connection,Web Search API,established,2,0,2,0
+prevention_methodology,Anomaly Detection and Guardrail Classifiers,established,5,0,4,1
+prevention_methodology,Egress Domain Allowlisting,partial,4,0,2,0
+prevention_methodology,Human-in-the-Loop Approval,established,2,0,0,2
+prevention_methodology,Information-Flow Control and Policy Enforcement,established,9,0,3,7
+prevention_methodology,Input Content Sanitization,established,2,0,1,0
+prevention_methodology,Integrity and Provenance Verification,established,6,0,1,2
+prevention_methodology,Least-Privilege Access Scoping,established,3,0,0,2
+prevention_methodology,Memory and Persistence Write Validation,established,7,0,0,1
+prevention_methodology,Model-Level Robustness Training,established,8,0,2,4
+prevention_methodology,Output Sanitization and Escaping,established,7,1,3,2
+prevention_methodology,Passive Content Rendering Restriction,partial,4,0,1,1
+prevention_methodology,Resource and Rate Limiting,established,6,1,0,1
+prevention_methodology,Sandboxing and Execution Isolation,established,2,0,1,2
+prevention_methodology,Structured Query and Command Validation,established,2,0,2,0
+prevention_methodology,System Prompt and Instruction Hardening,established,2,0,1,0
+prevention_methodology,Trusted-Untrusted Content Separation,established,4,0,3,1
+prevention_methodology,Vendor Vulnerability Patch,established,4,0,2,0

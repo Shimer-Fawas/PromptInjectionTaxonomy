@@ -1,0 +1,463 @@
+% =============================================================================
+% references.bib -- Prompt Injection in Deployed LLM Systems (revised survey)
+% Every entry below was checked against a primary source (NVD/CVE.org, Crossref,
+% arXiv, or the vendor/publisher's own page) as part of the August 2026 revision.
+% Two references present in the pre-review draft are deliberately NOT included:
+% an MDPI (Information) journal article (editorial instruction: do not cite
+% MDPI or Frontiers), and a preprints.org DOI that does not resolve on Crossref.
+% =============================================================================
+
+@misc{Abdelnabi2025,
+  author       = {Abdelnabi, Sahar and Fay, Aideen and Cherubin, Giovanni and Salem, Ahmed and Fritz, Mario and Paverd, Andrew},
+  title        = {Get My Drift? {C}atching {LLM} Task Drift with Activation Deltas},
+  year         = {2025},
+  howpublished = {arXiv:2406.00799. IEEE Conference on Secure and Trustworthy Machine Learning (SaTML 2025)},
+}
+
+@article{Biggio2012,
+  author  = {Biggio, Battista and Nelson, Blaine and Laskov, Pavel},
+  title   = {Poisoning Attacks Against Support Vector Machines},
+  year    = {2012},
+  journal = {Proceedings of the 29th International Conference on Machine Learning (ICML 2012)},
+  pages   = {1467--1474},
+  note    = {arXiv:1206.6389},
+}
+
+@inproceedings{Chen2025-SecAlign,
+  author    = {Chen, Sizhe and Zharmagambetov, Arman and Mahloujifar, Saeed and Chaudhuri, Kamalika and Wagner, David and Guo, Chuan},
+  title     = {{SecAlign}: {D}efending Against Prompt Injection with Preference Optimization},
+  booktitle = {Proceedings of the 2025 ACM SIGSAC Conference on Computer and Communications Security (CCS '25)},
+  year      = {2025},
+  pages     = {2833--2847},
+  doi       = {10.1145/3719027.3744836},
+}
+
+@inproceedings{Chen2025-StruQ,
+  author    = {Chen, Sizhe and Piet, Julien and Sitawarin, Chawin and Wagner, David},
+  title     = {{StruQ}: {D}efending Against Prompt Injection with Structured Queries},
+  booktitle = {34th USENIX Security Symposium (USENIX Security 25)},
+  year      = {2025},
+  pages     = {2383--2400},
+}
+
+@misc{Costa2025,
+  author       = {Costa, Manuel and K{\"o}pf, Boris and Kolluri, Aashish and Paverd, Andrew and Russinovich, Mark and Salem, Ahmed and Tople, Shruti and Wutschitz, Lukas and Zanella-B{\'e}guelin, Santiago},
+  title        = {Securing {AI} Agents with Information-Flow Control},
+  year         = {2025},
+  howpublished = {arXiv:2505.23643},
+}
+
+@misc{CVE-2025-53773,
+  author       = {{MITRE/NVD}},
+  title        = {{CVE-2025-53773}: {GitHub} Copilot and Visual Studio Remote Code Execution Vulnerability},
+  year         = {2025},
+  note         = {CVSS v3.1 base score 7.8 (Microsoft CNA), CWE-77 (command injection). Published 2025-08-12.},
+  howpublished = {\url{https://nvd.nist.gov/vuln/detail/CVE-2025-53773}},
+}
+
+@misc{CVE-2025-64660,
+  author       = {{MITRE/NVD}},
+  title        = {{CVE-2025-64660}: {GitHub} Copilot and Visual Studio Code Remote Code Execution Vulnerability},
+  year         = {2025},
+  note         = {CVSS v3.1 base score 8.0, CWE-284 (improper access control). Published 2025-11-20. A distinct, later vulnerability from the ``CamoLeak'' incident; see \cite{CamoLeak-Legit}.},
+  howpublished = {\url{https://nvd.nist.gov/vuln/detail/CVE-2025-64660}},
+}
+
+@misc{CVE-2025-54135,
+  author       = {{MITRE/NVD}},
+  title        = {{CVE-2025-54135} and {CVE-2025-54136}: {C}ursor {IDE} {CurXecute} and {MCPoison}},
+  year         = {2025},
+  howpublished = {\url{https://nvd.nist.gov/vuln/detail/CVE-2025-54135}},
+}
+
+@misc{CVE-2026-25253,
+  author       = {{MITRE/NVD}},
+  title        = {{CVE-2026-25253}: {OpenClaw} (aka clawdbot/{M}oltbot) before 2026.1.29 obtains a \texttt{gatewayUrl} value from a query string and automatically makes a {W}eb{S}ocket connection without prompting, sending a token value},
+  year         = {2026},
+  note         = {CVSS v3.1 8.8, CWE-669.},
+  howpublished = {\url{https://nvd.nist.gov/vuln/detail/CVE-2026-25253}},
+}
+
+@misc{CVE-2026-35650,
+  author       = {{MITRE/NVD/CNA (VulnCheck)}},
+  title        = {{CVE-2026-35650}: {OpenClaw} \textless\ 2026.3.22 Environment Variable Override Bypass via Inconsistent Sanitization},
+  year         = {2026},
+  note         = {CNA-submitted CVSS v3.1 7.5; NVD primary-scored CVSS v3.1 8.8 (the two differ on Attack Complexity).},
+  howpublished = {\url{https://nvd.nist.gov/vuln/detail/CVE-2026-35650}},
+}
+
+@misc{CamoLeak-Legit,
+  author       = {Mayraz, Omer and {Legit Security}},
+  title        = {{CamoLeak}: {C}ritical {GitHub} Copilot Vulnerability Leaks Private Source Code},
+  year         = {2025},
+  note         = {GitHub Camo image-proxy exfiltration chain against GitHub Copilot Chat, reported at CVSS 9.6 by the discoverer; patched by GitHub, August 2025. Exact CVE assignment is not settled in public reporting.},
+  howpublished = {\url{https://www.legitsecurity.com/blog/camoleak-critical-github-copilot-vulnerability-leaks-private-source-code}},
+}
+
+@inproceedings{Debenedetti2024,
+  author    = {Debenedetti, Edoardo and Zhang, Jie and Balunovic, Mislav and Beurer-Kellner, Luca and Fischer, Marc and Tram{\`e}r, Florian},
+  title     = {{AgentDojo}: {A} Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for {LLM} Agents},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS 2024 Datasets and Benchmarks Track)},
+  volume    = {37},
+  pages     = {82895--82920},
+  year      = {2024},
+}
+
+@misc{Debenedetti2025-CaMeL,
+  author       = {Debenedetti, Edoardo and Shumailov, Ilia and Fan, Tianqi and Hayes, Jamie and Carlini, Nicholas and Fabian, Daniel and Kern, Christoph and Shi, Chongyang and Terzis, Andreas and Tram{\`e}r, Florian},
+  title        = {{CaMeL}: {D}efeating Prompt Injections by Design},
+  year         = {2025},
+  howpublished = {arXiv:2503.18813},
+}
+
+@inproceedings{Deng2024,
+  author    = {Deng, Yue and Zhang, Wenxuan and Pan, Sinno Jialin and Bing, Lidong},
+  title     = {Multilingual Jailbreak Challenges in Large Language Models},
+  booktitle = {12th International Conference on Learning Representations (ICLR 2024)},
+  year      = {2024},
+}
+
+@techreport{EU-AIAct,
+  author      = {{European Parliament and Council of the European Union}},
+  title       = {Regulation ({EU}) 2024/1689 of the {E}uropean {P}arliament and of the {C}ouncil of 13 {J}une 2024 Laying Down Harmonised Rules on Artificial Intelligence (Artificial Intelligence Act)},
+  institution = {Official Journal of the European Union},
+  number      = {OJ L 2024/1689},
+  year        = {2024},
+}
+
+@misc{EchoLeak,
+  author       = {Reddy, Pavan and Gujral, Aditya Sanjay},
+  title        = {{EchoLeak}: {T}he First Real-World Zero-Click Prompt Injection Exploit in a Production {LLM} System},
+  year         = {2025},
+  note         = {arXiv:2509.10540. CVE-2025-32711, CVSS 9.3, Microsoft 365 Copilot, patched June 2025.},
+}
+
+@article{Feinstein1990,
+  author  = {Feinstein, Alvan R. and Cicchetti, Domenic V.},
+  title   = {High Agreement but Low Kappa: {I}. {T}he Problems of Two Paradoxes},
+  journal = {Journal of Clinical Epidemiology},
+  volume  = {43},
+  number  = {6},
+  pages   = {543--549},
+  year    = {1990},
+}
+
+@inproceedings{Goodfellow2015,
+  author    = {Goodfellow, Ian J. and Shlens, Jonathon and Szegedy, Christian},
+  title     = {Explaining and Harnessing Adversarial Examples},
+  booktitle = {3rd International Conference on Learning Representations (ICLR 2015)},
+  year      = {2015},
+  note      = {arXiv:1412.6572},
+}
+
+@inproceedings{Greshake2023,
+  author    = {Greshake, Kai and Abdelnabi, Sahar and Mishra, Shailesh and Endres, Christoph and Holz, Thorsten and Fritz, Mario},
+  title     = {Not What You've Signed Up For: {C}ompromising Real-World {LLM}-Integrated Applications with Indirect Prompt Injection},
+  booktitle = {Proceedings of the 16th ACM Workshop on Artificial Intelligence and Security (AISec '23)},
+  year      = {2023},
+  doi       = {10.1145/3605764.3623985},
+}
+
+@article{He2025,
+  author  = {He, Feng and Zhu, Tianqing and Ye, Dayong and Liu, Bo and Zhou, Wanlei and Yu, Philip S.},
+  title   = {The Emerged Security and Privacy of {LLM} Agent: {A} Survey with Case Studies},
+  journal = {ACM Computing Surveys},
+  volume  = {58},
+  number  = {6},
+  pages   = {1--36},
+  year    = {2025},
+  doi     = {10.1145/3773080},
+}
+
+@misc{Hines2024,
+  author       = {Hines, Keegan and Lopez, Gary and Hall, Matthew and Zarfati, Federico and Zunger, Yonatan and Kiciman, Emre},
+  title        = {Defending Against Indirect Prompt Injection Attacks with Spotlighting},
+  year         = {2024},
+  howpublished = {arXiv:2403.14720},
+}
+
+@inproceedings{Hung2025,
+  author    = {Hung, Kuo-Han and Ko, Ching-Yun and Rawat, Ambrish and Chung, I-Hsin and Hsu, Winston H. and Chen, Pin-Yu},
+  title     = {Attention Tracker: {D}etecting Prompt Injection Attacks in {LLM}s},
+  booktitle = {Findings of the Association for Computational Linguistics: NAACL 2025},
+  year      = {2025},
+}
+
+@book{Krippendorff2004,
+  author    = {Krippendorff, Klaus},
+  title     = {Content Analysis: {A}n Introduction to Its Methodology},
+  edition   = {2nd},
+  publisher = {Sage},
+  year      = {2004},
+}
+
+@inproceedings{Li2025-DRIFT,
+  author    = {Li, Hao and Liu, Xiaogeng and Chiu, Hung-Chun and Li, Dianqi and Zhang, Ning and Xiao, Chaowei},
+  title     = {{DRIFT}: {D}ynamic Rule-Based Defense with Injection Isolation for Securing {LLM} Agents},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS 2025)},
+  year      = {2025},
+}
+
+@inproceedings{Li2025-PIGuard,
+  author    = {Li, Hao and Liu, Ximing and Chiu, Hsuan-Che and Li, Daoyuan and Zhang, Neil and Xiao, Chaowei},
+  title     = {{PIGuard}: {A}ddressing Over-Defence in Prompt Injection Guardrails},
+  booktitle = {63rd Annual Meeting of the Association for Computational Linguistics (ACL 2025)},
+  year      = {2025},
+}
+
+@inproceedings{Liu2024,
+  author    = {Liu, Yupei and Jia, Yuqi and Geng, Runpeng and Jia, Jinyuan and Gong, Neil Zhenqiang},
+  title     = {Formalizing and Benchmarking Prompt Injection Attacks and Defenses},
+  booktitle = {Proceedings of the 33rd USENIX Security Symposium},
+  pages     = {1831--1847},
+  year      = {2024},
+}
+
+@inproceedings{Liu2025-DataSentinel,
+  author    = {Liu, Yupei and Jia, Yuqi and Jia, Jinyuan and Song, Dawn and Gong, Neil Zhenqiang},
+  title     = {{DataSentinel}: {A} Game-Theoretic Detection of Prompt Injection Attacks},
+  booktitle = {2025 IEEE Symposium on Security and Privacy (S\&P 2025)},
+  pages     = {2190--2208},
+  year      = {2025},
+}
+
+@techreport{MITRE-ATLAS,
+  author      = {{MITRE Corporation}},
+  title       = {{MITRE ATLAS}: {A}dversarial Threat Landscape for Artificial-Intelligence Systems},
+  institution = {MITRE Corporation},
+  note        = {Version 5.x},
+  year        = {2024},
+  howpublished= {\url{https://atlas.mitre.org/}},
+}
+
+@techreport{NIST-AI-RMF,
+  author      = {{National Institute of Standards and Technology}},
+  title       = {Artificial Intelligence Risk Management Framework ({AI RMF} 1.0)},
+  institution = {NIST},
+  number      = {NIST AI 100-1},
+  year        = {2023},
+}
+
+@misc{OWASP-Top10,
+  author       = {{OWASP Foundation}},
+  title        = {{OWASP} Top 10 for Large Language Model Applications, Version 2.0},
+  year         = {2025},
+  howpublished = {\url{https://owasp.org/www-project-top-10-for-large-language-model-applications/}},
+}
+
+@inproceedings{Passonneau2006,
+  author    = {Passonneau, Rebecca J.},
+  title     = {Measuring Agreement on Set-Valued Items ({MASI}) for Semantic and Pragmatic Annotation},
+  booktitle = {5th International Conference on Language Resources and Evaluation (LREC 2006)},
+  pages     = {831--836},
+  year      = {2006},
+}
+
+@misc{Perez2022,
+  author       = {Perez, F\'abio and Ribeiro, Ian},
+  title        = {Ignore Previous Prompt: {A}ttack Techniques for Language Models},
+  year         = {2022},
+  howpublished = {arXiv:2211.09527},
+}
+
+@inproceedings{Piet2024,
+  author    = {Piet, Julien and Alrashed, Maha and Sitawarin, Chawin and Chen, Sizhe and Wei, Zeyu and Sun, Elizabeth and Alomair, Basel and Wagner, David},
+  title     = {{JATMO}: {P}rompt Injection Defense by Task-Specific Finetuning},
+  booktitle = {European Symposium on Research in Computer Security (ESORICS 2024)},
+  pages     = {105--124},
+  year      = {2024},
+}
+
+@misc{Rossi2024,
+  author       = {Rossi, Sippo and Michel, Alisia Marianne and Mukkamala, Raghava Rao and Thatcher, Jason Bennett},
+  title        = {An Early Categorization of Prompt Injection Attacks on Large Language Models},
+  year         = {2024},
+  howpublished = {arXiv:2402.00898},
+}
+
+@misc{ShadowLeak,
+  author       = {Nakibly, Gabi and Babo, Zvika and Uziel, Maor and {Radware}},
+  title        = {{ShadowLeak}: {T}he First Service-Side Leaking, Zero-Click Vulnerability in {ChatGPT} Deep Research},
+  year         = {2025},
+  note         = {Zero-click exfiltration via ChatGPT Deep Research connector/email injection; disclosed by Radware, patched by OpenAI, September 2025.},
+  howpublished = {\url{https://www.radware.com/security/threat-advisories-and-attack-reports/shadowleak/}},
+}
+
+@misc{Shi2025-ProgEnt,
+  author       = {Shi, Tianneng and He, Jingxuan and Wang, Zhun and Li, Hongwei and Wu, Linyu and Guo, Wenbo and Song, Dawn},
+  title        = {{Progent}: {S}ecuring {AI} Agents with Privilege Control},
+  year         = {2025},
+  howpublished = {arXiv:2504.11703},
+}
+
+@inproceedings{Szegedy2014,
+  author    = {Szegedy, Christian and Zaremba, Wojciech and Sutskever, Ilya and Bruna, Joan and Erhan, Dumitru and Goodfellow, Ian J. and Fergus, Rob},
+  title     = {Intriguing Properties of Neural Networks},
+  booktitle = {2nd International Conference on Learning Representations (ICLR 2014)},
+  year      = {2014},
+  note      = {arXiv:1312.6199},
+}
+
+@techreport{Unit42-2026,
+  author      = {{Palo Alto Networks Unit 42}},
+  title       = {Fooling {AI} Agents: {W}eb-Based Indirect Prompt Injection Observed in the Wild},
+  institution = {Palo Alto Networks},
+  year        = {2026},
+  note        = {Published 2026-03-03. Identifies 22 distinct in-the-wild techniques; four-tier severity classification by attacker intent.},
+  howpublished= {\url{https://unit42.paloaltonetworks.com/ai-agent-prompt-injection/}},
+}
+
+@misc{Wallace2024,
+  author       = {Wallace, Eric and Xiao, Kai and Leike, Reimar and Weng, Lilian and Heidecke, Johannes and Beutel, Alex},
+  title        = {The Instruction Hierarchy: {T}raining {LLM}s to Prioritize Privileged Instructions},
+  year         = {2024},
+  howpublished = {arXiv:2404.13208},
+}
+
+@article{Wang2025-CSUR,
+  author  = {Wang, Shang and Zhu, Tianqing and Liu, Bo and Ding, Ming and Ye, Dayong and Zhou, Wanlei and Yu, Philip S.},
+  title   = {Unique Security and Privacy Threats of Large Language Models: {A} Comprehensive Survey},
+  journal = {ACM Computing Surveys},
+  volume  = {58},
+  number  = {4},
+  articleno = {83},
+  year    = {2025},
+  doi     = {10.1145/3764113},
+  note    = {Cited once under its verified-correct author list; a prior draft duplicated this DOI under a second, incorrect author list.},
+}
+
+@misc{Wang2026-SoK,
+  author       = {Wang, Peiran and Li, Xinfeng and Xiang, Chong and Zhang, Jinghuai and Li, Ying and Zhang, Lixia and Wang, Xiaofeng and Tian, Yuan},
+  title        = {The Landscape of Prompt Injection Threats in {LLM} Agents: {F}rom Taxonomy to Analysis},
+  year         = {2026},
+  howpublished = {arXiv:2602.10453},
+  note         = {Systematic review of 78 papers (37 attack, 41 defence), collected through October 2025; introduces the AgentPI benchmark.},
+}
+
+@misc{Wu2025,
+  author       = {Wu, Tong and Zhang, Shujian and Song, Kaiqiang and Xu, Silei and Zhao, Sanqiang and Agrawal, Ravi and Indurthi, Sathish Reddy and Xiang, Chong and Mittal, Prateek and Zhou, Wenxuan},
+  title        = {Instructional Segment Embedding: {I}mproving {LLM} Safety with Instruction Hierarchy},
+  year         = {2025},
+  howpublished = {arXiv:2410.09102. 13th International Conference on Learning Representations (ICLR 2025)},
+}
+
+@misc{Xiang2024,
+  author       = {Xiang, Chong and Wu, Tong and Zhong, Zexuan and Wagner, David and Chen, Danqi and Mittal, Prateek},
+  title        = {Certifiably Robust {RAG} Against Retrieval Corruption},
+  year         = {2024},
+  howpublished = {arXiv:2405.15556},
+}
+
+@inproceedings{Zhan2024-InjecAgent,
+  author    = {Zhan, Qiusi and Liang, Zhixiang and Ying, Zifan and Kang, Daniel},
+  title     = {{InjecAgent}: {B}enchmarking Indirect Prompt Injections in Tool-Integrated {LLM} Agents},
+  booktitle = {Findings of the Association for Computational Linguistics (ACL 2024)},
+  pages     = {10471--10506},
+  year      = {2024},
+}
+
+@inproceedings{Zhan2025-Adaptive,
+  author    = {Zhan, Qiusi and Fang, Richard and Panchal, Henil Shalin and Kang, Daniel},
+  title     = {Adaptive Attacks Break Defenses Against Indirect Prompt Injection Attacks on {LLM} Agents},
+  booktitle = {Findings of the Association for Computational Linguistics: NAACL 2025},
+  year      = {2025},
+  note      = {arXiv:2503.00061. Tests 8 non-architectural defences; does not evaluate Spotlighting or any architectural-isolation defence.},
+}
+
+@inproceedings{Zhang2025-ASB,
+  author    = {Zhang, Hanrong and Huang, Jingyuan and Mei, Kai and Yao, Yifei and Wang, Zhenting and Zhan, Chenlu and Wang, Hongwei and Zhang, Yongfeng},
+  title     = {Agent Security Bench ({ASB}): {F}ormalizing and Benchmarking Attacks and Defenses in {LLM}-Based Agents},
+  booktitle = {13th International Conference on Learning Representations (ICLR 2025)},
+  year      = {2025},
+  note      = {arXiv:2410.02644. Exact quote used in \S9.2: ``...with the highest average attack success rate of 84.30\%, but limited effectiveness shown in current defenses'' (Mixed Attack pattern, 3.22\% refusal rate).},
+}
+
+@inproceedings{Zhang2025-RAGForensics,
+  author    = {Zhang, Baolei and Xin, Haoran and Fang, Minghong and Liu, Zhuqing and Yi, Biao and Li, Tong and Liu, Zheli},
+  title     = {Traceback of Poisoning Attacks to Retrieval-Augmented Generation},
+  booktitle = {ACM Web Conference 2025 (WWW '25)},
+  pages     = {2085--2097},
+  year      = {2025},
+}
+
+@inproceedings{Zhong2026,
+  author    = {Zhong, Yinan and Miao, Qianhao and Chen, Yanjiao and Deng, Jiangyi and Cheng, Yushi and Xu, Wenyuan},
+  title     = {Attention is All You Need to Defend Against Indirect Prompt Injection Attacks in {LLM}s},
+  booktitle = {Network and Distributed System Security Symposium (NDSS 2026)},
+  year      = {2026},
+  note      = {Introduces the ``Rennervate'' defense framework; arXiv:2512.08417.},
+}
+
+@misc{Zhu2025-MELON,
+  author       = {Zhu, Kaijie and Yang, Xianjun and Wang, Jindong and Guo, Wenbo and Wang, William Yang},
+  title        = {{MELON}: {P}rovable Defense Against Indirect Prompt Injection Attacks in {AI} Agents},
+  year         = {2025},
+  howpublished = {arXiv:2502.05174. ICML 2025.},
+}
+
+@misc{ZombAIs,
+  author       = {Rehberger, Johann},
+  title        = {{ZombAIs}: {C}laude Computer Use {C2} Hijack via Indirect Prompt Injection},
+  year         = {2024},
+  howpublished = {\url{https://embracethered.com/blog/posts/2024/claude-computer-use-c2-the-zombais-are-coming/}},
+}
+
+@misc{Zou2023-GCG,
+  author       = {Zou, Andy and Wang, Zifan and Carlini, Nicholas and Nasr, Milad and Kolter, J. Zico and Fredrikson, Matt},
+  title        = {Universal and Transferable Adversarial Attacks on Aligned Language Models},
+  year         = {2023},
+  howpublished = {arXiv:2307.15043},
+}
+
+@inproceedings{Chen2024-AgentPoison,
+  author    = {Chen, Zhaorun and Xiang, Zhen and Xiao, Chaowei and Song, Dawn and Li, Bo},
+  title     = {{AgentPoison}: {R}ed-teaming {LLM} Agents via Poisoning Memory or Knowledge Bases},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS 2024)},
+  year      = {2024},
+  note      = {arXiv:2407.12784},
+}
+
+@inproceedings{Zou2025-PoisonedRAG,
+  author    = {Zou, Wei and Geng, Runpeng and Wang, Binghui and Jia, Jinyuan},
+  title     = {{PoisonedRAG}: {K}nowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models},
+  booktitle = {34th USENIX Security Symposium (USENIX Security 25)},
+  year      = {2025},
+  note      = {arXiv:2402.07867},
+}
+
+@inproceedings{Wei2023-Jailbroken,
+  author    = {Wei, Alexander and Haghtalab, Nika and Steinhardt, Jacob},
+  title     = {Jailbroken: {H}ow Does {LLM} Safety Training Fail?},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS 2023)},
+  year      = {2023},
+}
+
+@inproceedings{Li2026-MCPFirstLook,
+  author    = {Li, Xiaofan and Gao, Xing},
+  title     = {A First Look at the Security Issues in the Model Context Protocol Ecosystem},
+  booktitle = {Proceedings of the 56th Annual IEEE/IFIP International Conference on Dependable Systems and Networks (DSN 2026)},
+  year      = {2026},
+  note      = {arXiv:2510.16558},
+}
+
+@misc{Hasan2026-MCPGlance,
+  author       = {Hasan, Mohammed Mehedi and Li, Hao and Fallahzadeh, Emad and Rajbahadur, Gopi Krishnan and Adams, Bram and Hassan, Ahmed E.},
+  title        = {Model Context Protocol ({MCP}) at First Glance: {S}tudying the Security and Maintainability of {MCP} Servers},
+  year         = {2026},
+  howpublished = {arXiv:2506.13538},
+}
+
+@misc{Shen2026-MCP38,
+  author       = {Shen, Yi Ting and Toyoda, Kentaroh and Leung, Alex},
+  title        = {{MCP-38}: {A} Comprehensive Threat Taxonomy for Model Context Protocol Systems},
+  year         = {2026},
+  howpublished = {arXiv:2603.18063},
+}
+
+@misc{Maloyan2026-CodingAssistants,
+  author       = {Maloyan, Narek and Namiot, Dmitry},
+  title        = {Prompt Injection Attacks on Agentic Coding Assistants: {A} Systematic Analysis of Vulnerabilities in Skills, Tools, and Protocol Ecosystems},
+  year         = {2026},
+  howpublished = {arXiv:2601.17548},
+  note         = {Meta-analysis synthesising 78 studies (2021--2026); reports adaptive-attack success exceeding 85\% against state-of-the-art defences.},
+}
